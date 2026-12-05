@@ -1,0 +1,10 @@
+{
+  "name": "LookingGlass_Extensions",
+  "version_number": "0.4.19",
+  "website_url": "",
+  "description": "English HUNK details and optional Quality, MoreQuality, Faithful, Classic Items Returns, VanillaVoid, Fortunes and Starstorm item totals through LookingGlass. Display only; content mods are optional.",
+  "dependencies": [
+    "bbepis-BepInExPack-5.4.2113",
+    "DropPod-LookingGlass-1.16.4"
+  ]
+}

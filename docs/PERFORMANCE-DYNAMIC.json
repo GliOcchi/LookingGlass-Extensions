@@ -1,0 +1,22 @@
+{
+  "runtime": ".NET 8.0.33",
+  "iterationsPerRound": 100000,
+  "rounds": 5,
+  "qualityUncached": {
+    "medianNanoseconds": 421.911,
+    "bytesPerCall": 640
+  },
+  "qualityCached": {
+    "medianNanoseconds": 29.815,
+    "bytesPerCall": 0
+  },
+  "numericReflection": {
+    "medianNanoseconds": 53.332,
+    "bytesPerCall": 24
+  },
+  "numericCompiled": {
+    "medianNanoseconds": 21.026,
+    "bytesPerCall": 0
+  },
+  "note": "Isolated .NET stable Quality-extra text and live numeric field access; excludes inventory capture, LookingGlass, Unity, hooks and full tooltip composition; not an FPS/whole-game CPU result"
+}

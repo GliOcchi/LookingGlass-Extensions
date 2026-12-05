@@ -1,0 +1,11 @@
+{
+  "runtime": ".NET 8.0.33",
+  "scenario": "Stable MUP wheel text; live compiled input capture plus formatter versus snapshot cache; no Unity, hooks, config lookups or game loop",
+  "iterationsPerRound": 100000,
+  "rounds": 5,
+  "uncachedMedianNanoseconds": 1262.02,
+  "cachedMedianNanoseconds": 17.877,
+  "uncachedBytesPerCall": 5192,
+  "cachedBytesPerCall": 0,
+  "note": "Synthetic .NET microbenchmark, not an FPS or Unity/Mono CPU measurement"
+}

@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework><RestorePackagesWithLockFile>true</RestorePackagesWithLockFile></PropertyGroup>
+ <ItemGroup>
+  <Compile Include="../src/Display.cs" Link="Display.cs"/><Compile Include="../src/QCounts.cs" Link="QCounts.cs"/>
+  <Compile Include="../src/MoreQualityRules.cs" Link="MoreQualityRules.cs"/>
+  <Compile Include="../src/MoreQualityValues.cs" Link="MoreQualityValues.cs"/>
+  <Compile Include="../src/MoreQualityPresentation.cs" Link="MoreQualityPresentation.cs"/>
+  <Compile Include="../src/QualityRules.cs" Link="QualityRules.cs"/><Compile Include="../src/StarstormRules.cs" Link="StarstormRules.cs"/>
+  <Compile Include="../src/WeaponPresentation.cs" Link="WeaponPresentation.cs"/>
+  <Compile Include="../src/HunkAttachments.cs" Link="HunkAttachments.cs"/><Compile Include="../src/HunkProfiles.cs" Link="HunkProfiles.cs"/>
+  <Compile Include="../src/HunkItemRules.cs" Link="HunkItemRules.cs"/>
+  <Compile Include="../src/QualityPresentation.cs" Link="QualityPresentation.cs"/>
+  <Compile Include="../src/QualityBaselinePolicy.cs" Link="QualityBaselinePolicy.cs"/>
+  <Compile Include="../src/QualityCurrentRules.cs" Link="QualityCurrentRules.cs"/>
+  <Compile Include="../src/QualityBuffTexts.cs" Link="QualityBuffTexts.cs"/>
+  <Compile Include="../src/EnemyPingText.cs" Link="EnemyPingText.cs"/>
+  <Compile Include="../src/BuffTokenRegistration.cs" Link="BuffTokenRegistration.cs"/>
+  <Compile Include="../src/SnapshotTextCache.cs" Link="SnapshotTextCache.cs"/>
+  <Compile Include="../src/QualityEffectsCache.cs" Link="QualityEffectsCache.cs"/>
+  <Compile Include="../src/LiveNumberFields.cs" Link="LiveNumberFields.cs"/>
+  <Compile Include="../src/LiveObjectNumbers.cs" Link="LiveObjectNumbers.cs"/>
+  <Compile Include="../src/SurvivorSkillRules.cs" Link="SurvivorSkillRules.cs"/>
+  <Compile Include="../src/ElementalistSkillRules.cs" Link="ElementalistSkillRules.cs"/>
+  <Compile Include="../src/AdditionalItemRules.cs" Link="AdditionalItemRules.cs"/>
+  <Compile Include="../src/ClassicItemRules.cs" Link="ClassicItemRules.cs"/>
+  <Compile Include="../src/FaithfulRules.cs" Link="FaithfulRules.cs"/>
+  <Compile Include="../src/FortunesRules.cs" Link="FortunesRules.cs"/>
+  <Compile Include="../src/LostItemRules.cs" Link="LostItemRules.cs"/>
+  <Compile Include="../src/VanillaVoidRules.cs" Link="VanillaVoidRules.cs"/>
+  <Compile Include="../src/More033Rules.cs" Link="More033Rules.cs"/>
+  <Compile Include="../src/More033Data.cs" Link="More033Data.cs"/>
+  <Reference Include="Microsoft.CodeAnalysis"><HintPath>$(MSBuildToolsPath)/Roslyn/bincore/Microsoft.CodeAnalysis.dll</HintPath></Reference>
+  <Reference Include="Microsoft.CodeAnalysis.CSharp"><HintPath>$(MSBuildToolsPath)/Roslyn/bincore/Microsoft.CodeAnalysis.CSharp.dll</HintPath></Reference>
+  <PackageReference Include="Mono.Cecil" Version="0.11.4"/>
+ </ItemGroup>
+</Project>
